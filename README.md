@@ -25,17 +25,17 @@ Active/active multi-region architectures fail silently when cross-region RTT cli
 ```mermaid
 quadrantChart
     title Active/Active Regional Pair RTT vs RPO SLA Margin
-    x-axis Low Replication RPO Lag --> High Replication RPO Lag
-    y-axis Tight RTT Budget --> Relaxed RTT Budget
-    quadrant-1 High-RTT & High-RPO Margin
-    quadrant-2 High-RTT & Strict-RPO
-    quadrant-3 Tight-RTT & Strict-RPO
-    quadrant-4 Tight-RTT & High-RPO Margin
-    "EU-West to EU-Central": [0.18, 0.82]
-    "US-East to US-West": [0.76, 0.74]
-    "US-East to EU-West": [0.24, 0.28]
-    "Quorum-5-Arbiter": [0.78, 0.26]
-    "AP to US-West-Edge": [0.64, 0.56]
+    x-axis Strict RPO --> Relaxed RPO
+    y-axis Tight RTT --> Relaxed RTT
+    quadrant-1 High RTT / High RPO
+    quadrant-2 High RTT / Strict RPO
+    quadrant-3 Low RTT / Strict RPO
+    quadrant-4 Low RTT / High RPO
+    "EU-W <-> EU-C": [0.20, 0.80]
+    "US-E <-> US-W": [0.80, 0.78]
+    "US-E <-> EU-W": [0.20, 0.22]
+    "Quorum-5": [0.80, 0.22]
+    "AP <-> US-W": [0.72, 0.58]
 ```
 
 ### 2. Multi-Region Active/Active Release & Ledger GitFlow
@@ -251,5 +251,6 @@ MIT — see `LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md
 ## 25. Testing & Performance Benchmarks (`tests/test_activemeshctl.py`)
 
 - Covers positive/negative validation, RTT/RPO/loss SLA checks, quorum/split-brain checks, artifact compilation, SHA-256 ledger tamper detection, and 1,000-iteration evaluation throughput benchmarks.
+
 
 
