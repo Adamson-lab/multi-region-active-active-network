@@ -1,0 +1,29 @@
+{
+  "active_regions": 3,
+  "environment": "prod",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.1,
+  "max_rpo_ms": 250.0,
+  "max_rtt_ms": 35.0,
+  "mesh_tags": [
+    "prod_active_mesh",
+    "regional_pair_or_triad",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "eu-network",
+  "peer_region": "eu-central-1",
+  "primary_region": "eu-west-1",
+  "provider": "cross-region-peering",
+  "quorum_healthy": true,
+  "region_id": "mesh-peer-euw1-euc1-005",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.01,
+  "simulated_rpo_ms": 65.0,
+  "simulated_rtt_ms": 21.6,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "ACTIVE_ACTIVE_MESH"
+}

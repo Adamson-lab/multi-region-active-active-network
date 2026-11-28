@@ -1,0 +1,29 @@
+{
+  "active_regions": 2,
+  "environment": "staging",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.25,
+  "max_rpo_ms": 500.0,
+  "max_rtt_ms": 45.0,
+  "mesh_tags": [
+    "nonprod_active_mesh",
+    "regional_pair_or_triad",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "platform-sre",
+  "peer_region": "ca-central-1",
+  "primary_region": "us-east-2",
+  "provider": "cross-region-peering",
+  "quorum_healthy": true,
+  "region_id": "mesh-peer-stg-hub-006",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.04,
+  "simulated_rpo_ms": 150.0,
+  "simulated_rtt_ms": 27.4,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "CROSS_REGION_HUB"
+}

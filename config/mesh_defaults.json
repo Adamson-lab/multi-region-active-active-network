@@ -1,0 +1,21 @@
+{
+  "allowed_providers": [
+    "anycast-global-edge",
+    "cross-region-peering",
+    "active-active-data-mesh",
+    "quorum-witness-control"
+  ],
+  "allowed_topologies": [
+    "ACTIVE_ACTIVE_MESH",
+    "ANYCAST_RING",
+    "WITNESS_QUORUM",
+    "CROSS_REGION_HUB"
+  ],
+  "allowed_environments": ["prod", "staging", "dev", "shared-services", "global-edge"],
+  "min_active_regions": 2,
+  "max_active_regions": 16,
+  "default_max_rtt_ms": 45.0,
+  "default_max_rpo_ms": 500.0,
+  "min_loss_pct": 0.0,
+  "max_loss_pct": 100.0
+}

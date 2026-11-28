@@ -1,0 +1,3 @@
+flowchart LR
+    Mutate["Tamper payload_json or hash"] --> Verify["MeshAuditLedger.verify()"]
+    Verify --> Fail["Returns (False, mismatch)"]

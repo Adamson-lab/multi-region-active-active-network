@@ -1,0 +1,4 @@
+flowchart LR
+    RPO["simulated_rpo_ms"] --> Gate{"<= max_rpo_ms?"}
+    Gate -->|Yes| Pass["RPO SLA Met"]
+    Gate -->|No| Fail["RPO SLA Violated"]

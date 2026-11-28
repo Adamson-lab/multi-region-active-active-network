@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="multi-region-active-active-network" tests="12" failures="0" errors="0">
+  <testcase classname="anycast-global-edge" name="mesh-anycast-af1-euw2-002" time="0.0940"/>
+  <testcase classname="anycast-global-edge" name="mesh-anycast-ap1-usw1-003" time="0.1185"/>
+  <testcase classname="anycast-global-edge" name="mesh-anycast-use1-euw1-001" time="0.0684"/>
+  <testcase classname="active-active-data-mesh" name="mesh-data-dev-009" time="0.0620"/>
+  <testcase classname="active-active-data-mesh" name="mesh-data-proxy-008" time="0.0880"/>
+  <testcase classname="active-active-data-mesh" name="mesh-data-rpo-007" time="0.0741"/>
+  <testcase classname="cross-region-peering" name="mesh-peer-euw1-euc1-005" time="0.0216"/>
+  <testcase classname="cross-region-peering" name="mesh-peer-stg-hub-006" time="0.0274"/>
+  <testcase classname="cross-region-peering" name="mesh-peer-use1-usw2-004" time="0.0582"/>
+  <testcase classname="quorum-witness-control" name="mesh-quorum-ctrl-012" time="0.0560"/>
+  <testcase classname="quorum-witness-control" name="mesh-quorum-fence-011" time="0.0198"/>
+  <testcase classname="quorum-witness-control" name="mesh-quorum-five-010" time="0.0665"/>
+</testsuite>

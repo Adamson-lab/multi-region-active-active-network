@@ -1,0 +1,4 @@
+provider_id: active-active-data-mesh
+mesh_engine: MULTI_PRIMARY_REPLICATION_AND_RPO_GUARD
+default_active_regions: 3
+enforces_quorum: true

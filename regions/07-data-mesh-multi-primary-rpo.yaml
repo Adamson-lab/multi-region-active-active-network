@@ -1,0 +1,16 @@
+region_id: mesh-data-rpo-007
+provider: active-active-data-mesh
+environment: prod
+topology: ACTIVE_ACTIVE_MESH
+primary_region: us-east-1
+peer_region: eu-central-1
+active_regions: 3
+max_rtt_ms: 90.0
+simulated_rtt_ms: 74.1
+max_rpo_ms: 300.0
+simulated_rpo_ms: 110.0
+max_loss_pct: 0.1
+simulated_loss_pct: 0.02
+quorum_healthy: true
+split_brain_detected: false
+owner_team: data-mesh

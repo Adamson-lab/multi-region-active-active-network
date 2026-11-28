@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Declarative Multi-Region Active/Active Network Specification",
+  "type": "object",
+  "required": [
+    "region_id",
+    "provider",
+    "environment",
+    "topology",
+    "primary_region",
+    "peer_region",
+    "active_regions",
+    "max_rtt_ms",
+    "simulated_rtt_ms",
+    "max_rpo_ms",
+    "simulated_rpo_ms",
+    "max_loss_pct",
+    "simulated_loss_pct",
+    "quorum_healthy",
+    "split_brain_detected",
+    "owner_team"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "region_id": { "type": "string", "minLength": 4, "maxLength": 64 },
+    "provider": {
+      "enum": [
+        "anycast-global-edge",
+        "cross-region-peering",
+        "active-active-data-mesh",
+        "quorum-witness-control"
+      ]
+    },
+    "environment": { "enum": ["prod", "staging", "dev", "shared-services", "global-edge"] },
+    "topology": {
+      "enum": ["ACTIVE_ACTIVE_MESH", "ANYCAST_RING", "WITNESS_QUORUM", "CROSS_REGION_HUB"]
+    },
+    "primary_region": { "type": "string", "minLength": 3, "maxLength": 64 },
+    "peer_region": { "type": "string", "minLength": 3, "maxLength": 64 },
+    "active_regions": { "type": "integer", "minimum": 2, "maximum": 16 },
+    "max_rtt_ms": { "type": "number", "minimum": 0.1, "maximum": 10000.0 },
+    "simulated_rtt_ms": { "type": "number", "minimum": 0.0, "maximum": 10000.0 },
+    "max_rpo_ms": { "type": "number", "minimum": 0.0, "maximum": 60000.0 },
+    "simulated_rpo_ms": { "type": "number", "minimum": 0.0, "maximum": 60000.0 },
+    "max_loss_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+    "simulated_loss_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+    "quorum_healthy": { "type": "boolean" },
+    "split_brain_detected": { "type": "boolean" },
+    "owner_team": { "type": "string", "minLength": 2, "maxLength": 64 }
+  }
+}

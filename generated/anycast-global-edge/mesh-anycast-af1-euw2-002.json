@@ -1,0 +1,29 @@
+{
+  "active_regions": 3,
+  "environment": "prod",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.5,
+  "max_rpo_ms": 600.0,
+  "max_rtt_ms": 120.0,
+  "mesh_tags": [
+    "prod_active_mesh",
+    "regional_pair_or_triad",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "edge-routing",
+  "peer_region": "eu-west-2",
+  "primary_region": "af-south-1",
+  "provider": "anycast-global-edge",
+  "quorum_healthy": true,
+  "region_id": "mesh-anycast-af1-euw2-002",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.08,
+  "simulated_rpo_ms": 210.0,
+  "simulated_rtt_ms": 94.0,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "ANYCAST_RING"
+}

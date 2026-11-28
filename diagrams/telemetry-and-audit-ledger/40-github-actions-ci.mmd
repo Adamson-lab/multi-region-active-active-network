@@ -1,0 +1,5 @@
+flowchart LR
+    Push["Push / PR"] --> Doc["doctor.py"]
+    Doc --> Val["activemeshctl validate"]
+    Val --> Comp["activemeshctl compile"]
+    Comp --> Test["unittest discover"]

@@ -1,0 +1,16 @@
+region_id: mesh-quorum-five-010
+provider: quorum-witness-control
+environment: prod
+topology: WITNESS_QUORUM
+primary_region: us-east-1
+peer_region: eu-west-1
+active_regions: 5
+max_rtt_ms: 85.0
+simulated_rtt_ms: 66.5
+max_rpo_ms: 250.0
+simulated_rpo_ms: 85.0
+max_loss_pct: 0.1
+simulated_loss_pct: 0.01
+quorum_healthy: true
+split_brain_detected: false
+owner_team: consensus-ops

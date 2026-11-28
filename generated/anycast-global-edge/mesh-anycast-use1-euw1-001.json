@@ -1,0 +1,29 @@
+{
+  "active_regions": 4,
+  "environment": "global-edge",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.2,
+  "max_rpo_ms": 500.0,
+  "max_rtt_ms": 80.0,
+  "mesh_tags": [
+    "prod_active_mesh",
+    "multi_region_quorum_4plus",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "global-edge",
+  "peer_region": "eu-west-1",
+  "primary_region": "us-east-1",
+  "provider": "anycast-global-edge",
+  "quorum_healthy": true,
+  "region_id": "mesh-anycast-use1-euw1-001",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.02,
+  "simulated_rpo_ms": 140.0,
+  "simulated_rtt_ms": 68.4,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "ANYCAST_RING"
+}

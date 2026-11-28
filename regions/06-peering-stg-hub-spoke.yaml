@@ -1,0 +1,16 @@
+region_id: mesh-peer-stg-hub-006
+provider: cross-region-peering
+environment: staging
+topology: CROSS_REGION_HUB
+primary_region: us-east-2
+peer_region: ca-central-1
+active_regions: 2
+max_rtt_ms: 45.0
+simulated_rtt_ms: 27.4
+max_rpo_ms: 500.0
+simulated_rpo_ms: 150.0
+max_loss_pct: 0.25
+simulated_loss_pct: 0.04
+quorum_healthy: true
+split_brain_detected: false
+owner_team: platform-sre

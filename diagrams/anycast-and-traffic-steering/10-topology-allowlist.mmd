@@ -1,0 +1,4 @@
+flowchart LR
+    Topo["topology"] --> Set{"ACTIVE_ACTIVE_MESH / ANYCAST_RING / WITNESS_QUORUM / CROSS_REGION_HUB?"}
+    Set -->|Yes| Ok["Valid"]
+    Set -->|No| Err["Invalid"]

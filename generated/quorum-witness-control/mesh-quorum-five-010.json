@@ -1,0 +1,29 @@
+{
+  "active_regions": 5,
+  "environment": "prod",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.1,
+  "max_rpo_ms": 250.0,
+  "max_rtt_ms": 85.0,
+  "mesh_tags": [
+    "prod_active_mesh",
+    "multi_region_quorum_4plus",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "consensus-ops",
+  "peer_region": "eu-west-1",
+  "primary_region": "us-east-1",
+  "provider": "quorum-witness-control",
+  "quorum_healthy": true,
+  "region_id": "mesh-quorum-five-010",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.01,
+  "simulated_rpo_ms": 85.0,
+  "simulated_rtt_ms": 66.5,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "WITNESS_QUORUM"
+}

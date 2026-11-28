@@ -1,0 +1,16 @@
+region_id: mesh-anycast-af1-euw2-002
+provider: anycast-global-edge
+environment: prod
+topology: ANYCAST_RING
+primary_region: af-south-1
+peer_region: eu-west-2
+active_regions: 3
+max_rtt_ms: 120.0
+simulated_rtt_ms: 94.0
+max_rpo_ms: 600.0
+simulated_rpo_ms: 210.0
+max_loss_pct: 0.5
+simulated_loss_pct: 0.08
+quorum_healthy: true
+split_brain_detected: false
+owner_team: edge-routing

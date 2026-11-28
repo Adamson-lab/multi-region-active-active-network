@@ -1,0 +1,4 @@
+flowchart LR
+    Reg["active_regions"] --> Bounds{"2 <= n <= 16?"}
+    Bounds -->|Yes| Ok["Valid Mesh Count"]
+    Bounds -->|No| Err["Reject Count"]

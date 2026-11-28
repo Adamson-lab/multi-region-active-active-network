@@ -1,0 +1,4 @@
+flowchart LR
+    Q{"quorum_healthy == true?"}
+    Q -->|Yes| Ok["Quorum Healthy"]
+    Q -->|No| Fail["FAIL Quorum Unhealthy"]

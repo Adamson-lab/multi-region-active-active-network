@@ -1,0 +1,16 @@
+region_id: mesh-data-proxy-008
+provider: active-active-data-mesh
+environment: prod
+topology: CROSS_REGION_HUB
+primary_region: us-west-2
+peer_region: ap-northeast-1
+active_regions: 3
+max_rtt_ms: 110.0
+simulated_rtt_ms: 88.0
+max_rpo_ms: 400.0
+simulated_rpo_ms: 165.0
+max_loss_pct: 0.2
+simulated_loss_pct: 0.03
+quorum_healthy: true
+split_brain_detected: false
+owner_team: storage-core

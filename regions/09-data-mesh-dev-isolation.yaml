@@ -1,0 +1,16 @@
+region_id: mesh-data-dev-009
+provider: active-active-data-mesh
+environment: dev
+topology: ACTIVE_ACTIVE_MESH
+primary_region: us-east-1
+peer_region: us-west-1
+active_regions: 2
+max_rtt_ms: 100.0
+simulated_rtt_ms: 62.0
+max_rpo_ms: 1000.0
+simulated_rpo_ms: 240.0
+max_loss_pct: 1.0
+simulated_loss_pct: 0.15
+quorum_healthy: true
+split_brain_detected: false
+owner_team: dev-infra

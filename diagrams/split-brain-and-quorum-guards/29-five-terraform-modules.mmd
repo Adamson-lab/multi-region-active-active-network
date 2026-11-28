@@ -1,0 +1,6 @@
+flowchart TB
+    M1["anycast-steering-controller"] --> Stack["multi-region-active-active-suite"]
+    M2["cross-region-mesh-link"] --> Stack
+    M3["quorum-witness-node"] --> Stack
+    M4["active-active-telemetry-sink"] --> Stack
+    M5["mesh-evidence-vault"] --> Stack

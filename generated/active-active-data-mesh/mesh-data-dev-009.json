@@ -1,0 +1,29 @@
+{
+  "active_regions": 2,
+  "environment": "dev",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 1.0,
+  "max_rpo_ms": 1000.0,
+  "max_rtt_ms": 100.0,
+  "mesh_tags": [
+    "nonprod_active_mesh",
+    "regional_pair_or_triad",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "dev-infra",
+  "peer_region": "us-west-1",
+  "primary_region": "us-east-1",
+  "provider": "active-active-data-mesh",
+  "quorum_healthy": true,
+  "region_id": "mesh-data-dev-009",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.15,
+  "simulated_rpo_ms": 240.0,
+  "simulated_rtt_ms": 62.0,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "ACTIVE_ACTIVE_MESH"
+}

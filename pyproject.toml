@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "activemeshctl"
+version = "2.0.0"
+description = "Multi-Region Active/Active Network Design as Code: declarative regional mesh specs, latency/RPO/quorum SLA gating, JUnit/CSV/JSON/TXT reports, and SHA-256 audit ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+activemeshctl = "activemeshctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

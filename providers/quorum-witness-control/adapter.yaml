@@ -1,0 +1,4 @@
+provider_id: quorum-witness-control
+mesh_engine: ARBITER_QUORUM_AND_SPLIT_BRAIN_FENCER
+default_active_regions: 5
+enforces_quorum: true

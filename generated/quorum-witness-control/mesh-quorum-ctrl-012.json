@@ -1,0 +1,29 @@
+{
+  "active_regions": 5,
+  "environment": "shared-services",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.2,
+  "max_rpo_ms": 300.0,
+  "max_rtt_ms": 75.0,
+  "mesh_tags": [
+    "nonprod_active_mesh",
+    "multi_region_quorum_4plus",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "control-plane",
+  "peer_region": "us-west-2",
+  "primary_region": "us-east-1",
+  "provider": "quorum-witness-control",
+  "quorum_healthy": true,
+  "region_id": "mesh-quorum-ctrl-012",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.02,
+  "simulated_rpo_ms": 95.0,
+  "simulated_rtt_ms": 56.0,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "WITNESS_QUORUM"
+}

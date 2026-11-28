@@ -1,0 +1,16 @@
+MULTI-REGION ACTIVE/ACTIVE NETWORK DESIGN — EXECUTION SUMMARY
+==============================================================
+[PASS] mesh-anycast-af1-euw2-002 (anycast-global-edge/ANYCAST_RING) af-south-1<->eu-west-2 rtt=94.0ms/120.0ms rpo=210.0ms/600.0ms
+[PASS] mesh-anycast-ap1-usw1-003 (anycast-global-edge/ANYCAST_RING) ap-southeast-1<->us-west-1 rtt=118.5ms/150.0ms rpo=310.0ms/800.0ms
+[PASS] mesh-anycast-use1-euw1-001 (anycast-global-edge/ANYCAST_RING) us-east-1<->eu-west-1 rtt=68.4ms/80.0ms rpo=140.0ms/500.0ms
+[PASS] mesh-data-dev-009 (active-active-data-mesh/ACTIVE_ACTIVE_MESH) us-east-1<->us-west-1 rtt=62.0ms/100.0ms rpo=240.0ms/1000.0ms
+[PASS] mesh-data-proxy-008 (active-active-data-mesh/CROSS_REGION_HUB) us-west-2<->ap-northeast-1 rtt=88.0ms/110.0ms rpo=165.0ms/400.0ms
+[PASS] mesh-data-rpo-007 (active-active-data-mesh/ACTIVE_ACTIVE_MESH) us-east-1<->eu-central-1 rtt=74.1ms/90.0ms rpo=110.0ms/300.0ms
+[PASS] mesh-peer-euw1-euc1-005 (cross-region-peering/ACTIVE_ACTIVE_MESH) eu-west-1<->eu-central-1 rtt=21.6ms/35.0ms rpo=65.0ms/250.0ms
+[PASS] mesh-peer-stg-hub-006 (cross-region-peering/CROSS_REGION_HUB) us-east-2<->ca-central-1 rtt=27.4ms/45.0ms rpo=150.0ms/500.0ms
+[PASS] mesh-peer-use1-usw2-004 (cross-region-peering/ACTIVE_ACTIVE_MESH) us-east-1<->us-west-2 rtt=58.2ms/70.0ms rpo=120.0ms/400.0ms
+[PASS] mesh-quorum-ctrl-012 (quorum-witness-control/WITNESS_QUORUM) us-east-1<->us-west-2 rtt=56.0ms/75.0ms rpo=95.0ms/300.0ms
+[PASS] mesh-quorum-fence-011 (quorum-witness-control/WITNESS_QUORUM) eu-central-1<->eu-west-2 rtt=19.8ms/40.0ms rpo=55.0ms/200.0ms
+[PASS] mesh-quorum-five-010 (quorum-witness-control/WITNESS_QUORUM) us-east-1<->eu-west-1 rtt=66.5ms/85.0ms rpo=85.0ms/250.0ms
+--------------------------------------------------------------
+TOTAL=12 PASS=12 FAIL=0

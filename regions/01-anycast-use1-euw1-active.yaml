@@ -1,0 +1,16 @@
+region_id: mesh-anycast-use1-euw1-001
+provider: anycast-global-edge
+environment: global-edge
+topology: ANYCAST_RING
+primary_region: us-east-1
+peer_region: eu-west-1
+active_regions: 4
+max_rtt_ms: 80.0
+simulated_rtt_ms: 68.4
+max_rpo_ms: 500.0
+simulated_rpo_ms: 140.0
+max_loss_pct: 0.2
+simulated_loss_pct: 0.02
+quorum_healthy: true
+split_brain_detected: false
+owner_team: global-edge

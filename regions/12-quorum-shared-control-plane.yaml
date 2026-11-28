@@ -1,0 +1,16 @@
+region_id: mesh-quorum-ctrl-012
+provider: quorum-witness-control
+environment: shared-services
+topology: WITNESS_QUORUM
+primary_region: us-east-1
+peer_region: us-west-2
+active_regions: 5
+max_rtt_ms: 75.0
+simulated_rtt_ms: 56.0
+max_rpo_ms: 300.0
+simulated_rpo_ms: 95.0
+max_loss_pct: 0.2
+simulated_loss_pct: 0.02
+quorum_healthy: true
+split_brain_detected: false
+owner_team: control-plane

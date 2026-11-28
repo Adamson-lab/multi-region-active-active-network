@@ -1,0 +1,16 @@
+region_id: mesh-quorum-fence-011
+provider: quorum-witness-control
+environment: prod
+topology: WITNESS_QUORUM
+primary_region: eu-central-1
+peer_region: eu-west-2
+active_regions: 3
+max_rtt_ms: 40.0
+simulated_rtt_ms: 19.8
+max_rpo_ms: 200.0
+simulated_rpo_ms: 55.0
+max_loss_pct: 0.1
+simulated_loss_pct: 0.0
+quorum_healthy: true
+split_brain_detected: false
+owner_team: sec-resilience

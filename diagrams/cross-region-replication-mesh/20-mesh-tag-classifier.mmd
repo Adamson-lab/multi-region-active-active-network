@@ -1,0 +1,4 @@
+flowchart TB
+    Res["ActiveRegionResult"] --> T1["prod_active_mesh / nonprod_active_mesh"]
+    Res --> T2["multi_region_quorum_4plus / regional_pair_or_triad"]
+    Res --> T3["split_brain_free / rtt_rpo_loss_sla_compliant"]

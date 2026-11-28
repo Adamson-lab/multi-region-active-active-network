@@ -1,0 +1,4 @@
+flowchart LR
+    SB{"split_brain_detected == false?"}
+    SB -->|Yes| Ok["No Split-Brain"]
+    SB -->|No| Fail["FAIL Split-Brain"]

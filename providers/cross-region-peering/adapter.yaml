@@ -1,0 +1,4 @@
+provider_id: cross-region-peering
+mesh_engine: FULL_MESH_CROSS_REGION_BACKBONE_MONITOR
+default_active_regions: 3
+enforces_quorum: true

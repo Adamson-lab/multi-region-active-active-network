@@ -1,0 +1,16 @@
+region_id: mesh-peer-euw1-euc1-005
+provider: cross-region-peering
+environment: prod
+topology: ACTIVE_ACTIVE_MESH
+primary_region: eu-west-1
+peer_region: eu-central-1
+active_regions: 3
+max_rtt_ms: 35.0
+simulated_rtt_ms: 21.6
+max_rpo_ms: 250.0
+simulated_rpo_ms: 65.0
+max_loss_pct: 0.1
+simulated_loss_pct: 0.01
+quorum_healthy: true
+split_brain_detected: false
+owner_team: eu-network

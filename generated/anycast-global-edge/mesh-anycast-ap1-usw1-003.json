@@ -1,0 +1,29 @@
+{
+  "active_regions": 4,
+  "environment": "shared-services",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.5,
+  "max_rpo_ms": 800.0,
+  "max_rtt_ms": 150.0,
+  "mesh_tags": [
+    "nonprod_active_mesh",
+    "multi_region_quorum_4plus",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "traffic-ops",
+  "peer_region": "us-west-1",
+  "primary_region": "ap-southeast-1",
+  "provider": "anycast-global-edge",
+  "quorum_healthy": true,
+  "region_id": "mesh-anycast-ap1-usw1-003",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.1,
+  "simulated_rpo_ms": 310.0,
+  "simulated_rtt_ms": 118.5,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "ANYCAST_RING"
+}

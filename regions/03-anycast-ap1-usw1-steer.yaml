@@ -1,0 +1,16 @@
+region_id: mesh-anycast-ap1-usw1-003
+provider: anycast-global-edge
+environment: shared-services
+topology: ANYCAST_RING
+primary_region: ap-southeast-1
+peer_region: us-west-1
+active_regions: 4
+max_rtt_ms: 150.0
+simulated_rtt_ms: 118.5
+max_rpo_ms: 800.0
+simulated_rpo_ms: 310.0
+max_loss_pct: 0.5
+simulated_loss_pct: 0.1
+quorum_healthy: true
+split_brain_detected: false
+owner_team: traffic-ops

@@ -1,0 +1,19 @@
+erDiagram
+    REGION_SPEC ||--|| SLA_EVALUATION : validates
+    SLA_EVALUATION ||--|| PROVIDER_ARTIFACT : emits
+    SLA_EVALUATION ||--|| LEDGER_ENTRY : chains
+    REGION_SPEC {
+        string region_id
+        string topology
+        int active_regions
+    }
+    SLA_EVALUATION {
+        float simulated_rtt_ms
+        float simulated_rpo_ms
+        string status
+    }
+    LEDGER_ENTRY {
+        int seq
+        string prev_hash
+        string entry_hash
+    }

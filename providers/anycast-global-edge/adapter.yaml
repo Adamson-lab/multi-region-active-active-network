@@ -1,0 +1,4 @@
+provider_id: anycast-global-edge
+mesh_engine: ANYCAST_BGP_HEALTH_STEERING_AND_EDGE_POP_SIM
+default_active_regions: 4
+enforces_quorum: true

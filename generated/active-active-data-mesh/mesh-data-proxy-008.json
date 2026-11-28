@@ -1,0 +1,29 @@
+{
+  "active_regions": 3,
+  "environment": "prod",
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.2,
+  "max_rpo_ms": 400.0,
+  "max_rtt_ms": 110.0,
+  "mesh_tags": [
+    "prod_active_mesh",
+    "regional_pair_or_triad",
+    "split_brain_free",
+    "rtt_rpo_loss_sla_compliant"
+  ],
+  "owner_team": "storage-core",
+  "peer_region": "ap-northeast-1",
+  "primary_region": "us-west-2",
+  "provider": "active-active-data-mesh",
+  "quorum_healthy": true,
+  "region_id": "mesh-data-proxy-008",
+  "rpo_within_sla": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.03,
+  "simulated_rpo_ms": 165.0,
+  "simulated_rtt_ms": 88.0,
+  "split_brain_detected": false,
+  "status": "PASS",
+  "topology": "CROSS_REGION_HUB"
+}
