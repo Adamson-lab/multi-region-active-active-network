@@ -1,10 +1,10 @@
-﻿%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'main', 'rotateCommitLabel': false, 'commitStep': 110}}}%%
+﻿%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'main', 'commitLabelRotation': -20}}}%%
 gitGraph
-    commit id: "v1-init"
+    commit id: "init"
     branch mesh-tuning
     checkout mesh-tuning
-    commit id: "yaml-specs"
-    commit id: "rpo-gates"
+    commit id: "specs"
+    commit id: "rpo"
     checkout main
-    merge mesh-tuning id: "v2-release"
-    commit id: "sha256-chain"
+    merge mesh-tuning id: "v2"
+    commit id: "chain"

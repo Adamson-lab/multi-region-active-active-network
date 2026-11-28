@@ -31,26 +31,26 @@ quadrantChart
     quadrant-2 High-RTT & Strict-RPO
     quadrant-3 Tight-RTT & Strict-RPO
     quadrant-4 Tight-RTT & High-RPO Margin
-    EU-West <-> EU-Central: [0.18, 0.82]
-    US-East <-> US-West: [0.76, 0.74]
-    US-East <-> EU-West: [0.24, 0.28]
-    Quorum-5-Arbiter: [0.78, 0.26]
-    AP <-> US-West-Edge: [0.64, 0.56]
+    "EU-West to EU-Central": [0.18, 0.82]
+    "US-East to US-West": [0.76, 0.74]
+    "US-East to EU-West": [0.24, 0.28]
+    "Quorum-5-Arbiter": [0.78, 0.26]
+    "AP to US-West-Edge": [0.64, 0.56]
 ```
 
 ### 2. Multi-Region Active/Active Release & Ledger GitFlow
 
 ```mermaid
-%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'main', 'rotateCommitLabel': false, 'commitStep': 110}}}%%
+%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'main', 'commitLabelRotation': -20}}}%%
 gitGraph
-    commit id: "v1-init"
+    commit id: "init"
     branch mesh-tuning
     checkout mesh-tuning
-    commit id: "yaml-specs"
-    commit id: "rpo-gates"
+    commit id: "specs"
+    commit id: "rpo"
     checkout main
-    merge mesh-tuning id: "v2-release"
-    commit id: "sha256-chain"
+    merge mesh-tuning id: "v2"
+    commit id: "chain"
 ```
 
 ### 3. Declarative Spec to Artifact Flow
@@ -251,4 +251,5 @@ MIT — see `LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md
 ## 25. Testing & Performance Benchmarks (`tests/test_activemeshctl.py`)
 
 - Covers positive/negative validation, RTT/RPO/loss SLA checks, quorum/split-brain checks, artifact compilation, SHA-256 ledger tamper detection, and 1,000-iteration evaluation throughput benchmarks.
+
 
