@@ -31,11 +31,11 @@ quadrantChart
     quadrant-2 High RTT / Strict RPO
     quadrant-3 Low RTT / Strict RPO
     quadrant-4 Low RTT / High RPO
-    "EU-W <-> EU-C": [0.20, 0.80]
-    "US-E <-> US-W": [0.80, 0.78]
-    "US-E <-> EU-W": [0.20, 0.22]
+    "EU-W / EU-C": [0.20, 0.80]
+    "US-E / US-W": [0.80, 0.78]
+    "US-E / EU-W": [0.20, 0.22]
     "Quorum-5": [0.80, 0.22]
-    "AP <-> US-W": [0.72, 0.58]
+    "AP / US-W": [0.72, 0.58]
 ```
 
 ### 2. Multi-Region Active/Active Release & Ledger GitFlow
@@ -251,6 +251,7 @@ MIT — see `LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md
 ## 25. Testing & Performance Benchmarks (`tests/test_activemeshctl.py`)
 
 - Covers positive/negative validation, RTT/RPO/loss SLA checks, quorum/split-brain checks, artifact compilation, SHA-256 ledger tamper detection, and 1,000-iteration evaluation throughput benchmarks.
+
 
 
 
