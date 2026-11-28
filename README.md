@@ -1,4 +1,4 @@
-# Multi-Region Active/Active Network Design
+﻿# Multi-Region Active/Active Network Design
 
 Declarative Multi-Region Active/Active Network Design across global anycast edge (`anycast-global-edge`), cross-region peering (`cross-region-peering`), active/active data mesh (`active-active-data-mesh`), and quorum witness control (`quorum-witness-control`), featuring strict schema and region-count/topology validation, inter-region RTT and replication RPO SLA evaluation, packet-loss thresholds, quorum and split-brain checks, JSON/CSV/JUnit XML/TXT reporting, SHA-256 audit ledger chaining, Terraform modules, OPA Rego guardrails, and implementations across 6 programming languages (Python, Go, Rust, TypeScript, PowerShell, and Bash).
 
@@ -27,40 +27,42 @@ quadrantChart
     title Active/Active Regional Pair RTT vs RPO SLA Margin
     x-axis Low Replication RPO Lag --> High Replication RPO Lag
     y-axis Tight RTT Budget --> Relaxed RTT Budget
-    quadrant-1 Low-Latency Strict-RPO
-    quadrant-2 Low-Latency Relaxed-RPO
-    quadrant-3 High-Latency Strict-RPO
-    quadrant-4 High-Latency Relaxed-RPO
-    EU-West-to-EU-Central: [0.22, 0.84]
-    US-East-to-US-West: [0.30, 0.72]
-    US-East-to-EU-West: [0.34, 0.62]
-    Quorum-Five-Arbiter: [0.26, 0.68]
-    AP-to-US-West-Edge: [0.42, 0.45]
+    quadrant-1 High-RTT & High-RPO Margin
+    quadrant-2 High-RTT & Strict-RPO
+    quadrant-3 Tight-RTT & Strict-RPO
+    quadrant-4 Tight-RTT & High-RPO Margin
+    EU-West <-> EU-Central: [0.18, 0.82]
+    US-East <-> US-West: [0.76, 0.74]
+    US-East <-> EU-West: [0.24, 0.28]
+    Quorum-5-Arbiter: [0.78, 0.26]
+    AP <-> US-West-Edge: [0.64, 0.56]
 ```
 
 ### 2. Multi-Region Active/Active Release & Ledger GitFlow
 
 ```mermaid
+%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'main', 'rotateCommitLabel': false, 'commitStep': 110}}}%%
 gitGraph
-    commit id: "init-active-active-specs"
-    branch region-mesh-tuning
-    checkout region-mesh-tuning
-    commit id: "add-anycast-and-peering-yaml"
-    commit id: "enforce-rpo-and-quorum-gates"
+    commit id: "v1-init"
+    branch mesh-tuning
+    checkout mesh-tuning
+    commit id: "yaml-specs"
+    commit id: "rpo-gates"
     checkout main
-    merge region-mesh-tuning id: "release-v2-mesh-ledger"
-    commit id: "chain-sha256-audit-evidence"
+    merge mesh-tuning id: "v2-release"
+    commit id: "sha256-chain"
 ```
 
 ### 3. Declarative Spec to Artifact Flow
 
 ```mermaid
+%%{init: {'sankey': {'width': 760, 'height': 300, 'nodeAlignment': 'justify', 'showValues': false}}}%%
 sankey-beta
-    Declarative YAML Specs,activemeshctl Validator,12
-    activemeshctl Validator,RTT & RPO SLA Evaluator,12
-    RTT & RPO SLA Evaluator,Provider JSON & CSV Matrix,12
-    RTT & RPO SLA Evaluator,JUnit XML & Summary TXT,12
-    RTT & RPO SLA Evaluator,SHA-256 Audit Ledger,12
+    YAML Specs,Validator,12
+    Validator,SLA Engine,12
+    SLA Engine,JSON & CSV,4
+    SLA Engine,JUnit & TXT,4
+    SLA Engine,SHA-256 Ledger,4
 ```
 
 ### 4. Active/Active Regional Suites by Provider
@@ -249,3 +251,4 @@ MIT — see `LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md
 ## 25. Testing & Performance Benchmarks (`tests/test_activemeshctl.py`)
 
 - Covers positive/negative validation, RTT/RPO/loss SLA checks, quorum/split-brain checks, artifact compilation, SHA-256 ledger tamper detection, and 1,000-iteration evaluation throughput benchmarks.
+

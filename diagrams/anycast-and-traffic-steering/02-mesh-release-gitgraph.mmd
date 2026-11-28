@@ -1,9 +1,10 @@
+﻿%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'main', 'rotateCommitLabel': false, 'commitStep': 110}}}%%
 gitGraph
-    commit id: "init-active-active-specs"
-    branch region-mesh-tuning
-    checkout region-mesh-tuning
-    commit id: "add-anycast-and-peering-yaml"
-    commit id: "enforce-rpo-and-quorum-gates"
+    commit id: "v1-init"
+    branch mesh-tuning
+    checkout mesh-tuning
+    commit id: "yaml-specs"
+    commit id: "rpo-gates"
     checkout main
-    merge region-mesh-tuning id: "release-v2-mesh-ledger"
-    commit id: "chain-sha256-audit-evidence"
+    merge mesh-tuning id: "v2-release"
+    commit id: "sha256-chain"
